@@ -1,4 +1,4 @@
-# Maasin City, Southern Leyte CDRRMO/MDRRMO API & GIS Assets
+# Maasin City, Southern Leyte CDRRMO/MDRRMO API & GIS Assets.
 
 PHP 8.3 + PostgreSQL API, Maasin City municipal/barangay boundaries (71 features), and 9 QGIS-exported GeoJSON layers for Maasin City, Southern Leyte.
 
