@@ -1,0 +1,3483 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.798466,
+              10.13332
+            ],
+            [
+              124.806602,
+              10.13017
+            ],
+            [
+              124.820783,
+              10.12987
+            ],
+            [
+              124.834857,
+              10.130836
+            ],
+            [
+              124.837163,
+              10.130975
+            ],
+            [
+              124.840645,
+              10.131233
+            ],
+            [
+              124.845139,
+              10.132546
+            ],
+            [
+              124.852335,
+              10.130638
+            ],
+            [
+              124.858332,
+              10.12904
+            ],
+            [
+              124.867694,
+              10.127323
+            ],
+            [
+              124.874716,
+              10.126749
+            ],
+            [
+              124.885262,
+              10.123229
+            ],
+            [
+              124.892625,
+              10.11848
+            ],
+            [
+              124.909654,
+              10.131291
+            ],
+            [
+              124.945122,
+              10.151974
+            ],
+            [
+              124.933285,
+              10.174579
+            ],
+            [
+              124.92465,
+              10.176491
+            ],
+            [
+              124.933501,
+              10.2136
+            ],
+            [
+              124.93528,
+              10.223877
+            ],
+            [
+              124.949597,
+              10.232891
+            ],
+            [
+              124.934027,
+              10.237332
+            ],
+            [
+              124.923877,
+              10.239254
+            ],
+            [
+              124.900104,
+              10.259132
+            ],
+            [
+              124.876598,
+              10.259937
+            ],
+            [
+              124.870337,
+              10.253848
+            ],
+            [
+              124.862506,
+              10.254237
+            ],
+            [
+              124.853741,
+              10.233518
+            ],
+            [
+              124.842661,
+              10.232247
+            ],
+            [
+              124.830473,
+              10.227731
+            ],
+            [
+              124.826883,
+              10.213241
+            ],
+            [
+              124.808775,
+              10.200319
+            ],
+            [
+              124.789387,
+              10.195339
+            ],
+            [
+              124.783583,
+              10.189352
+            ],
+            [
+              124.765379,
+              10.185587
+            ],
+            [
+              124.757164,
+              10.171598
+            ],
+            [
+              124.757784,
+              10.160856
+            ],
+            [
+              124.767377,
+              10.149723
+            ],
+            [
+              124.773024,
+              10.140679
+            ],
+            [
+              124.785165,
+              10.137602
+            ],
+            [
+              124.798466,
+              10.13332
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "psgc": "0806407000",
+        "barangays": 70,
+        "boundary_type": "city",
+        "name": "Maasin City",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.846212,
+              10.139747
+            ],
+            [
+              124.840478,
+              10.136081
+            ],
+            [
+              124.840645,
+              10.131233
+            ],
+            [
+              124.845139,
+              10.132546
+            ],
+            [
+              124.846212,
+              10.139747
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Abgao",
+        "psgc": "0806407001",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Abgao",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.87354500000001,
+              10.137081
+            ],
+            [
+              124.871823,
+              10.139643
+            ],
+            [
+              124.859995,
+              10.137399
+            ],
+            [
+              124.856423,
+              10.133115
+            ],
+            [
+              124.858332,
+              10.12904
+            ],
+            [
+              124.867694,
+              10.127323
+            ],
+            [
+              124.87354500000001,
+              10.137081
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Asuncion",
+        "psgc": "0806407002",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Asuncion",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.826883,
+              10.213241
+            ],
+            [
+              124.808775,
+              10.200319
+            ],
+            [
+              124.811448,
+              10.186747
+            ],
+            [
+              124.818696,
+              10.178548
+            ],
+            [
+              124.82396,
+              10.179863
+            ],
+            [
+              124.823961,
+              10.18825
+            ],
+            [
+              124.824798,
+              10.19931
+            ],
+            [
+              124.827303,
+              10.201954
+            ],
+            [
+              124.826883,
+              10.213241
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Bactul II",
+        "psgc": "0806407003",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Bactul II",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.808775,
+              10.200319
+            ],
+            [
+              124.789387,
+              10.195339
+            ],
+            [
+              124.79834,
+              10.186466
+            ],
+            [
+              124.811448,
+              10.186747
+            ],
+            [
+              124.808775,
+              10.200319
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Bactul I",
+        "psgc": "0806407004",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Bactul I",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.812041,
+              10.154466
+            ],
+            [
+              124.799669,
+              10.159291
+            ],
+            [
+              124.804331,
+              10.148366
+            ],
+            [
+              124.798466,
+              10.13332
+            ],
+            [
+              124.806602,
+              10.13017
+            ],
+            [
+              124.813554,
+              10.151848
+            ],
+            [
+              124.812041,
+              10.154466
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Badiang",
+        "psgc": "0806407005",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Badiang",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.871387,
+              10.161143
+            ],
+            [
+              124.855315,
+              10.156425
+            ],
+            [
+              124.855906,
+              10.150294
+            ],
+            [
+              124.858955,
+              10.147368
+            ],
+            [
+              124.86834,
+              10.152387
+            ],
+            [
+              124.874899,
+              10.156787
+            ],
+            [
+              124.871387,
+              10.161143
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Bagtican",
+        "psgc": "0806407006",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Bagtican",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.913953,
+              10.188856
+            ],
+            [
+              124.907366,
+              10.201571
+            ],
+            [
+              124.89162,
+              10.188061
+            ],
+            [
+              124.889353,
+              10.182162
+            ],
+            [
+              124.901449,
+              10.176638
+            ],
+            [
+              124.913953,
+              10.188856
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Basak",
+        "psgc": "0806407007",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Basak",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.886731,
+              10.196385
+            ],
+            [
+              124.872701,
+              10.194654
+            ],
+            [
+              124.868729,
+              10.188706
+            ],
+            [
+              124.869655,
+              10.185555
+            ],
+            [
+              124.889353,
+              10.182162
+            ],
+            [
+              124.89162,
+              10.188061
+            ],
+            [
+              124.886731,
+              10.196385
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Bato II",
+        "psgc": "0806407008",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Bato II",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.889353,
+              10.182162
+            ],
+            [
+              124.869655,
+              10.185555
+            ],
+            [
+              124.865368,
+              10.175113
+            ],
+            [
+              124.875893,
+              10.171327
+            ],
+            [
+              124.889353,
+              10.182162
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Bato I",
+        "psgc": "0806407009",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Bato I",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.829868,
+              10.162356
+            ],
+            [
+              124.825701,
+              10.161206
+            ],
+            [
+              124.812041,
+              10.154466
+            ],
+            [
+              124.813554,
+              10.151848
+            ],
+            [
+              124.820225,
+              10.144096
+            ],
+            [
+              124.833616,
+              10.139811
+            ],
+            [
+              124.829868,
+              10.162356
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Batuan",
+        "psgc": "0806407010",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Batuan",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.885329,
+              10.234083
+            ],
+            [
+              124.872341,
+              10.246396
+            ],
+            [
+              124.869297,
+              10.233013
+            ],
+            [
+              124.870989,
+              10.226329
+            ],
+            [
+              124.881093,
+              10.229507
+            ],
+            [
+              124.885329,
+              10.234083
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Baugo",
+        "psgc": "0806407011",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Baugo",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.765379,
+              10.185587
+            ],
+            [
+              124.757164,
+              10.171598
+            ],
+            [
+              124.77029,
+              10.175723
+            ],
+            [
+              124.765379,
+              10.185587
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Bilibol",
+        "psgc": "0806407012",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Bilibol",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.852577,
+              10.165903
+            ],
+            [
+              124.848587,
+              10.168131
+            ],
+            [
+              124.843773,
+              10.156472
+            ],
+            [
+              124.847559,
+              10.144457
+            ],
+            [
+              124.855906,
+              10.150294
+            ],
+            [
+              124.855315,
+              10.156425
+            ],
+            [
+              124.852577,
+              10.165903
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Bogo",
+        "psgc": "0806407013",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Bogo",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.907366,
+              10.201571
+            ],
+            [
+              124.897519,
+              10.212214
+            ],
+            [
+              124.889347,
+              10.210711
+            ],
+            [
+              124.882596,
+              10.202751
+            ],
+            [
+              124.886731,
+              10.196385
+            ],
+            [
+              124.89162,
+              10.188061
+            ],
+            [
+              124.907366,
+              10.201571
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Cabadiangan",
+        "psgc": "0806407014",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Cabadiangan",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.772497,
+              10.16082
+            ],
+            [
+              124.757784,
+              10.160856
+            ],
+            [
+              124.767377,
+              10.149723
+            ],
+            [
+              124.774027,
+              10.158461
+            ],
+            [
+              124.772497,
+              10.16082
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Cabulihan",
+        "psgc": "0806407015",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Cabulihan",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.909654,
+              10.131291
+            ],
+            [
+              124.945122,
+              10.151974
+            ],
+            [
+              124.933285,
+              10.174579
+            ],
+            [
+              124.92465,
+              10.176491
+            ],
+            [
+              124.923811,
+              10.175416
+            ],
+            [
+              124.912856,
+              10.16413
+            ],
+            [
+              124.900393,
+              10.167606
+            ],
+            [
+              124.888273,
+              10.156451
+            ],
+            [
+              124.883879,
+              10.145964
+            ],
+            [
+              124.889858,
+              10.143006
+            ],
+            [
+              124.897782,
+              10.139311
+            ],
+            [
+              124.90772,
+              10.130883
+            ],
+            [
+              124.909654,
+              10.131291
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Cagnituan",
+        "psgc": "0806407016",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Cagnituan",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.8451,
+              10.175814
+            ],
+            [
+              124.837318,
+              10.175402
+            ],
+            [
+              124.83083,
+              10.164635
+            ],
+            [
+              124.843773,
+              10.156472
+            ],
+            [
+              124.848587,
+              10.168131
+            ],
+            [
+              124.8451,
+              10.175814
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Cambooc",
+        "psgc": "0806407017",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Cambooc",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.870337,
+              10.253848
+            ],
+            [
+              124.862506,
+              10.254237
+            ],
+            [
+              124.853741,
+              10.233518
+            ],
+            [
+              124.842661,
+              10.232247
+            ],
+            [
+              124.850999,
+              10.225544
+            ],
+            [
+              124.856783,
+              10.227546
+            ],
+            [
+              124.869297,
+              10.233013
+            ],
+            [
+              124.872341,
+              10.246396
+            ],
+            [
+              124.870337,
+              10.253848
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Cansirong",
+        "psgc": "0806407018",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Cansirong",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.859995,
+              10.137399
+            ],
+            [
+              124.856093,
+              10.138328
+            ],
+            [
+              124.85391,
+              10.136063
+            ],
+            [
+              124.856423,
+              10.133115
+            ],
+            [
+              124.859995,
+              10.137399
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Canturing",
+        "psgc": "0806407019",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Canturing",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.923811,
+              10.175416
+            ],
+            [
+              124.913953,
+              10.188856
+            ],
+            [
+              124.901449,
+              10.176638
+            ],
+            [
+              124.900393,
+              10.167606
+            ],
+            [
+              124.912856,
+              10.16413
+            ],
+            [
+              124.923811,
+              10.175416
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Canyuom",
+        "psgc": "0806407020",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Canyuom",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.875893,
+              10.171327
+            ],
+            [
+              124.865368,
+              10.175113
+            ],
+            [
+              124.852577,
+              10.165903
+            ],
+            [
+              124.855315,
+              10.156425
+            ],
+            [
+              124.871387,
+              10.161143
+            ],
+            [
+              124.875893,
+              10.171327
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Dongon",
+        "psgc": "0806407021",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Dongon",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.856783,
+              10.227546
+            ],
+            [
+              124.850999,
+              10.225544
+            ],
+            [
+              124.848097,
+              10.206417
+            ],
+            [
+              124.852883,
+              10.206133
+            ],
+            [
+              124.863694,
+              10.205525
+            ],
+            [
+              124.864669,
+              10.217872
+            ],
+            [
+              124.856783,
+              10.227546
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Gawisan",
+        "psgc": "0806407022",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Gawisan",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.770401,
+              10.169105
+            ],
+            [
+              124.77029,
+              10.175723
+            ],
+            [
+              124.757164,
+              10.171598
+            ],
+            [
+              124.757784,
+              10.160856
+            ],
+            [
+              124.772497,
+              10.16082
+            ],
+            [
+              124.770401,
+              10.169105
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Guadalupe",
+        "psgc": "0806407023",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Guadalupe",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.888273,
+              10.156451
+            ],
+            [
+              124.874899,
+              10.156787
+            ],
+            [
+              124.86834,
+              10.152387
+            ],
+            [
+              124.871823,
+              10.139643
+            ],
+            [
+              124.87354500000001,
+              10.137081
+            ],
+            [
+              124.87674,
+              10.141142
+            ],
+            [
+              124.880994,
+              10.141447
+            ],
+            [
+              124.883879,
+              10.145964
+            ],
+            [
+              124.888273,
+              10.156451
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Hanginan",
+        "psgc": "0806407024",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Hanginan",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.83739,
+              10.185879
+            ],
+            [
+              124.823961,
+              10.18825
+            ],
+            [
+              124.82396,
+              10.179863
+            ],
+            [
+              124.837318,
+              10.175402
+            ],
+            [
+              124.8451,
+              10.175814
+            ],
+            [
+              124.843867,
+              10.181918
+            ],
+            [
+              124.83739,
+              10.185879
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Hantag",
+        "psgc": "0806407025",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Hantag",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.934027,
+              10.237332
+            ],
+            [
+              124.923877,
+              10.239254
+            ],
+            [
+              124.920536,
+              10.231281
+            ],
+            [
+              124.918232,
+              10.223831
+            ],
+            [
+              124.922078,
+              10.216379
+            ],
+            [
+              124.933501,
+              10.2136
+            ],
+            [
+              124.93528,
+              10.223877
+            ],
+            [
+              124.934027,
+              10.237332
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Hinapu Daku",
+        "psgc": "0806407026",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Hinapu Daku",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.923877,
+              10.239254
+            ],
+            [
+              124.900104,
+              10.259132
+            ],
+            [
+              124.892201,
+              10.24071
+            ],
+            [
+              124.908959,
+              10.231622
+            ],
+            [
+              124.920536,
+              10.231281
+            ],
+            [
+              124.923877,
+              10.239254
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Hinapu Gamay",
+        "psgc": "0806407027",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Hinapu Gamay",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.897782,
+              10.139311
+            ],
+            [
+              124.889858,
+              10.143006
+            ],
+            [
+              124.880994,
+              10.141447
+            ],
+            [
+              124.87674,
+              10.141142
+            ],
+            [
+              124.874716,
+              10.126749
+            ],
+            [
+              124.885262,
+              10.123229
+            ],
+            [
+              124.897782,
+              10.139311
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Ibarra",
+        "psgc": "0806407028",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Ibarra",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.87674,
+              10.141142
+            ],
+            [
+              124.87354500000001,
+              10.137081
+            ],
+            [
+              124.867694,
+              10.127323
+            ],
+            [
+              124.874716,
+              10.126749
+            ],
+            [
+              124.87674,
+              10.141142
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Isagani",
+        "psgc": "0806407029",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Isagani",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.868729,
+              10.188706
+            ],
+            [
+              124.852072,
+              10.191262
+            ],
+            [
+              124.843867,
+              10.181918
+            ],
+            [
+              124.8451,
+              10.175814
+            ],
+            [
+              124.848587,
+              10.168131
+            ],
+            [
+              124.852577,
+              10.165903
+            ],
+            [
+              124.865368,
+              10.175113
+            ],
+            [
+              124.869655,
+              10.185555
+            ],
+            [
+              124.868729,
+              10.188706
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Laboon",
+        "psgc": "0806407030",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Laboon",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.795838,
+              10.161453999999999
+            ],
+            [
+              124.789895,
+              10.163982
+            ],
+            [
+              124.78431,
+              10.153648
+            ],
+            [
+              124.795838,
+              10.161453999999999
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Lanao",
+        "psgc": "0806407031",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Lanao",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.789387,
+              10.195339
+            ],
+            [
+              124.783583,
+              10.189352
+            ],
+            [
+              124.786416,
+              10.181494
+            ],
+            [
+              124.787151,
+              10.171125
+            ],
+            [
+              124.789895,
+              10.163982
+            ],
+            [
+              124.795838,
+              10.161453999999999
+            ],
+            [
+              124.799669,
+              10.159291
+            ],
+            [
+              124.818086,
+              10.173093
+            ],
+            [
+              124.818696,
+              10.178548
+            ],
+            [
+              124.811448,
+              10.186747
+            ],
+            [
+              124.79834,
+              10.186466
+            ],
+            [
+              124.789387,
+              10.195339
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Libhu",
+        "psgc": "0806407032",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Libhu",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.901449,
+              10.176638
+            ],
+            [
+              124.889353,
+              10.182162
+            ],
+            [
+              124.875893,
+              10.171327
+            ],
+            [
+              124.871387,
+              10.161143
+            ],
+            [
+              124.874899,
+              10.156787
+            ],
+            [
+              124.888273,
+              10.156451
+            ],
+            [
+              124.900393,
+              10.167606
+            ],
+            [
+              124.901449,
+              10.176638
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Lonoy",
+        "psgc": "0806407033",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Lonoy",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.900104,
+              10.259132
+            ],
+            [
+              124.876598,
+              10.259937
+            ],
+            [
+              124.870337,
+              10.253848
+            ],
+            [
+              124.872341,
+              10.246396
+            ],
+            [
+              124.885329,
+              10.234083
+            ],
+            [
+              124.889228,
+              10.235382
+            ],
+            [
+              124.892201,
+              10.24071
+            ],
+            [
+              124.900104,
+              10.259132
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Lunas",
+        "psgc": "0806407034",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Lunas",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.798466,
+              10.13332
+            ],
+            [
+              124.804331,
+              10.148366
+            ],
+            [
+              124.785165,
+              10.137602
+            ],
+            [
+              124.798466,
+              10.13332
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Mahayahay",
+        "psgc": "0806407035",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Mahayahay",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.852883,
+              10.206133
+            ],
+            [
+              124.848097,
+              10.206417
+            ],
+            [
+              124.827303,
+              10.201954
+            ],
+            [
+              124.824798,
+              10.19931
+            ],
+            [
+              124.841368,
+              10.190967
+            ],
+            [
+              124.852883,
+              10.206133
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Malapoc Norte",
+        "psgc": "0806407036",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Malapoc Norte",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.824798,
+              10.19931
+            ],
+            [
+              124.823961,
+              10.18825
+            ],
+            [
+              124.83739,
+              10.185879
+            ],
+            [
+              124.841368,
+              10.190967
+            ],
+            [
+              124.824798,
+              10.19931
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Malapoc Sur",
+        "psgc": "0806407037",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Malapoc Sur",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.856423,
+              10.133115
+            ],
+            [
+              124.85391,
+              10.136063
+            ],
+            [
+              124.852811,
+              10.135405
+            ],
+            [
+              124.852335,
+              10.130638
+            ],
+            [
+              124.858332,
+              10.12904
+            ],
+            [
+              124.856423,
+              10.133115
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Mambajao",
+        "psgc": "0806407038",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Mambajao",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.799669,
+              10.159291
+            ],
+            [
+              124.795838,
+              10.161453999999999
+            ],
+            [
+              124.78431,
+              10.153648
+            ],
+            [
+              124.780981,
+              10.154601
+            ],
+            [
+              124.773024,
+              10.140679
+            ],
+            [
+              124.785165,
+              10.137602
+            ],
+            [
+              124.804331,
+              10.148366
+            ],
+            [
+              124.799669,
+              10.159291
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Manhilo",
+        "psgc": "0806407039",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Manhilo",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.852811,
+              10.135405
+            ],
+            [
+              124.847209,
+              10.140015
+            ],
+            [
+              124.846212,
+              10.139747
+            ],
+            [
+              124.845139,
+              10.132546
+            ],
+            [
+              124.852335,
+              10.130638
+            ],
+            [
+              124.852811,
+              10.135405
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Mantahan",
+        "psgc": "0806407040",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Mantahan",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.90772,
+              10.130883
+            ],
+            [
+              124.897782,
+              10.139311
+            ],
+            [
+              124.885262,
+              10.123229
+            ],
+            [
+              124.892625,
+              10.11848
+            ],
+            [
+              124.90772,
+              10.130883
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Maria Clara",
+        "psgc": "0806407041",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Maria Clara",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.842661,
+              10.232247
+            ],
+            [
+              124.830473,
+              10.227731
+            ],
+            [
+              124.826883,
+              10.213241
+            ],
+            [
+              124.827303,
+              10.201954
+            ],
+            [
+              124.848097,
+              10.206417
+            ],
+            [
+              124.850999,
+              10.225544
+            ],
+            [
+              124.842661,
+              10.232247
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Matin-ao",
+        "psgc": "0806407042",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Matin-ao",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.858955,
+              10.147368
+            ],
+            [
+              124.855906,
+              10.150294
+            ],
+            [
+              124.847559,
+              10.144457
+            ],
+            [
+              124.847209,
+              10.140015
+            ],
+            [
+              124.852811,
+              10.135405
+            ],
+            [
+              124.85391,
+              10.136063
+            ],
+            [
+              124.856093,
+              10.138328
+            ],
+            [
+              124.858955,
+              10.147368
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Nasaug",
+        "psgc": "0806407043",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Nasaug",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.882596,
+              10.202751
+            ],
+            [
+              124.874369,
+              10.208536
+            ],
+            [
+              124.869737,
+              10.202648
+            ],
+            [
+              124.872701,
+              10.194654
+            ],
+            [
+              124.886731,
+              10.196385
+            ],
+            [
+              124.882596,
+              10.202751
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Nati",
+        "psgc": "0806407044",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Nati",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.904627,
+              10.227453
+            ],
+            [
+              124.889228,
+              10.235382
+            ],
+            [
+              124.885329,
+              10.234083
+            ],
+            [
+              124.881093,
+              10.229507
+            ],
+            [
+              124.888294,
+              10.217703
+            ],
+            [
+              124.894758,
+              10.219147
+            ],
+            [
+              124.907319,
+              10.220669000000001
+            ],
+            [
+              124.904627,
+              10.227453
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Nonok Norte",
+        "psgc": "0806407045",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Nonok Norte",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.918232,
+              10.223831
+            ],
+            [
+              124.907319,
+              10.220669000000001
+            ],
+            [
+              124.894758,
+              10.219147
+            ],
+            [
+              124.897519,
+              10.212214
+            ],
+            [
+              124.907366,
+              10.201571
+            ],
+            [
+              124.922078,
+              10.216379
+            ],
+            [
+              124.918232,
+              10.223831
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Nonok Sur",
+        "psgc": "0806407046",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Nonok Sur",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.783583,
+              10.189352
+            ],
+            [
+              124.765379,
+              10.185587
+            ],
+            [
+              124.77029,
+              10.175723
+            ],
+            [
+              124.786416,
+              10.181494
+            ],
+            [
+              124.783583,
+              10.189352
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Panan-awan",
+        "psgc": "0806407047",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Panan-awan",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.894758,
+              10.219147
+            ],
+            [
+              124.888294,
+              10.217703
+            ],
+            [
+              124.885538,
+              10.213702
+            ],
+            [
+              124.889347,
+              10.210711
+            ],
+            [
+              124.897519,
+              10.212214
+            ],
+            [
+              124.894758,
+              10.219147
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Pansaan",
+        "psgc": "0806407048",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Pansaan",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.908959,
+              10.231622
+            ],
+            [
+              124.892201,
+              10.24071
+            ],
+            [
+              124.889228,
+              10.235382
+            ],
+            [
+              124.904627,
+              10.227453
+            ],
+            [
+              124.908959,
+              10.231622
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Pinascohan",
+        "psgc": "0806407049",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Pinascohan",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.843773,
+              10.156472
+            ],
+            [
+              124.83083,
+              10.164635
+            ],
+            [
+              124.829868,
+              10.162356
+            ],
+            [
+              124.833616,
+              10.139811
+            ],
+            [
+              124.834986,
+              10.137375
+            ],
+            [
+              124.837968,
+              10.137418
+            ],
+            [
+              124.840478,
+              10.136081
+            ],
+            [
+              124.846212,
+              10.139747
+            ],
+            [
+              124.847209,
+              10.140015
+            ],
+            [
+              124.847559,
+              10.144457
+            ],
+            [
+              124.843773,
+              10.156472
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Rizal",
+        "psgc": "0806407050",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Rizal",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.837318,
+              10.175402
+            ],
+            [
+              124.82396,
+              10.179863
+            ],
+            [
+              124.818696,
+              10.178548
+            ],
+            [
+              124.818086,
+              10.173093
+            ],
+            [
+              124.825701,
+              10.161206
+            ],
+            [
+              124.829868,
+              10.162356
+            ],
+            [
+              124.83083,
+              10.164635
+            ],
+            [
+              124.837318,
+              10.175402
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "San Isidro",
+        "psgc": "0806407051",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "San Isidro",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.863694,
+              10.205525
+            ],
+            [
+              124.852883,
+              10.206133
+            ],
+            [
+              124.841368,
+              10.190967
+            ],
+            [
+              124.83739,
+              10.185879
+            ],
+            [
+              124.843867,
+              10.181918
+            ],
+            [
+              124.852072,
+              10.191262
+            ],
+            [
+              124.868729,
+              10.188706
+            ],
+            [
+              124.872701,
+              10.194654
+            ],
+            [
+              124.869737,
+              10.202648
+            ],
+            [
+              124.863694,
+              10.205525
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "San Jose",
+        "psgc": "0806407052",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "San Jose",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.869261,
+              10.214234
+            ],
+            [
+              124.864669,
+              10.217872
+            ],
+            [
+              124.863694,
+              10.205525
+            ],
+            [
+              124.869737,
+              10.202648
+            ],
+            [
+              124.874369,
+              10.208536
+            ],
+            [
+              124.869261,
+              10.214234
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "San Rafael",
+        "psgc": "0806407053",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "San Rafael",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.888294,
+              10.217703
+            ],
+            [
+              124.881093,
+              10.229507
+            ],
+            [
+              124.870989,
+              10.226329
+            ],
+            [
+              124.871689,
+              10.219243
+            ],
+            [
+              124.885538,
+              10.213702
+            ],
+            [
+              124.888294,
+              10.217703
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Santa Cruz",
+        "psgc": "0806407054",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Santa Cruz",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.889858,
+              10.143006
+            ],
+            [
+              124.883879,
+              10.145964
+            ],
+            [
+              124.880994,
+              10.141447
+            ],
+            [
+              124.889858,
+              10.143006
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Santa Rosa",
+        "psgc": "0806407055",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Santa Rosa",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.885538,
+              10.213702
+            ],
+            [
+              124.871689,
+              10.219243
+            ],
+            [
+              124.869261,
+              10.214234
+            ],
+            [
+              124.874369,
+              10.208536
+            ],
+            [
+              124.882596,
+              10.202751
+            ],
+            [
+              124.889347,
+              10.210711
+            ],
+            [
+              124.885538,
+              10.213702
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Santo Niño",
+        "psgc": "0806407056",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Santo Niño",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.780981,
+              10.154601
+            ],
+            [
+              124.774027,
+              10.158461
+            ],
+            [
+              124.767377,
+              10.149723
+            ],
+            [
+              124.773024,
+              10.140679
+            ],
+            [
+              124.780981,
+              10.154601
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Santo Rosario",
+        "psgc": "0806407057",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Santo Rosario",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.871823,
+              10.139643
+            ],
+            [
+              124.86834,
+              10.152387
+            ],
+            [
+              124.858955,
+              10.147368
+            ],
+            [
+              124.856093,
+              10.138328
+            ],
+            [
+              124.859995,
+              10.137399
+            ],
+            [
+              124.871823,
+              10.139643
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Soro-soro",
+        "psgc": "0806407058",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Soro-soro",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.837968,
+              10.137418
+            ],
+            [
+              124.834986,
+              10.137375
+            ],
+            [
+              124.834857,
+              10.130836
+            ],
+            [
+              124.837163,
+              10.130975
+            ],
+            [
+              124.837968,
+              10.137418
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Tagnipa",
+        "psgc": "0806407059",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Tagnipa",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.789895,
+              10.163982
+            ],
+            [
+              124.787151,
+              10.171125
+            ],
+            [
+              124.770401,
+              10.169105
+            ],
+            [
+              124.772497,
+              10.16082
+            ],
+            [
+              124.774027,
+              10.158461
+            ],
+            [
+              124.780981,
+              10.154601
+            ],
+            [
+              124.78431,
+              10.153648
+            ],
+            [
+              124.789895,
+              10.163982
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Tam-is",
+        "psgc": "0806407060",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Tam-is",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.787151,
+              10.171125
+            ],
+            [
+              124.786416,
+              10.181494
+            ],
+            [
+              124.77029,
+              10.175723
+            ],
+            [
+              124.770401,
+              10.169105
+            ],
+            [
+              124.787151,
+              10.171125
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Tawid",
+        "psgc": "0806407061",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Tawid",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.933501,
+              10.2136
+            ],
+            [
+              124.922078,
+              10.216379
+            ],
+            [
+              124.907366,
+              10.201571
+            ],
+            [
+              124.913953,
+              10.188856
+            ],
+            [
+              124.923811,
+              10.175416
+            ],
+            [
+              124.92465,
+              10.176491
+            ],
+            [
+              124.933501,
+              10.2136
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Tigbawan",
+        "psgc": "0806407062",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Tigbawan",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.825701,
+              10.161206
+            ],
+            [
+              124.818086,
+              10.173093
+            ],
+            [
+              124.799669,
+              10.159291
+            ],
+            [
+              124.812041,
+              10.154466
+            ],
+            [
+              124.825701,
+              10.161206
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Tomoy-tomoy",
+        "psgc": "0806407063",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Tomoy-tomoy",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.840478,
+              10.136081
+            ],
+            [
+              124.837968,
+              10.137418
+            ],
+            [
+              124.837163,
+              10.130975
+            ],
+            [
+              124.840645,
+              10.131233
+            ],
+            [
+              124.840478,
+              10.136081
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Tunga-tunga",
+        "psgc": "0806407064",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Tunga-tunga",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.870989,
+              10.226329
+            ],
+            [
+              124.869297,
+              10.233013
+            ],
+            [
+              124.856783,
+              10.227546
+            ],
+            [
+              124.864669,
+              10.217872
+            ],
+            [
+              124.869261,
+              10.214234
+            ],
+            [
+              124.871689,
+              10.219243
+            ],
+            [
+              124.870989,
+              10.226329
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Acasia",
+        "psgc": "0806407065",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Acasia",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.833616,
+              10.139811
+            ],
+            [
+              124.820225,
+              10.144096
+            ],
+            [
+              124.820783,
+              10.12987
+            ],
+            [
+              124.834857,
+              10.130836
+            ],
+            [
+              124.834986,
+              10.137375
+            ],
+            [
+              124.833616,
+              10.139811
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Combado",
+        "psgc": "0806407066",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Combado",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.93528,
+              10.223877
+            ],
+            [
+              124.949597,
+              10.232891
+            ],
+            [
+              124.934027,
+              10.237332
+            ],
+            [
+              124.93528,
+              10.223877
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Libertad",
+        "psgc": "0806407067",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Libertad",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.820225,
+              10.144096
+            ],
+            [
+              124.813554,
+              10.151848
+            ],
+            [
+              124.806602,
+              10.13017
+            ],
+            [
+              124.820783,
+              10.12987
+            ],
+            [
+              124.820225,
+              10.144096
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Lib-og",
+        "psgc": "0806407068",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Lib-og",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.892625,
+              10.11848
+            ],
+            [
+              124.909654,
+              10.131291
+            ],
+            [
+              124.90772,
+              10.130883
+            ],
+            [
+              124.892625,
+              10.11848
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "Pasay",
+        "psgc": "0806407069",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "Pasay",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.920536,
+              10.231281
+            ],
+            [
+              124.908959,
+              10.231622
+            ],
+            [
+              124.904627,
+              10.227453
+            ],
+            [
+              124.907319,
+              10.220669000000001
+            ],
+            [
+              124.918232,
+              10.223831
+            ],
+            [
+              124.920536,
+              10.231281
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "brgy_name": "San Agustin",
+        "psgc": "0806407070",
+        "city_psgc": "0806407000",
+        "city": "Maasin City",
+        "province": "Southern Leyte",
+        "boundary_type": "barangay",
+        "name": "San Agustin",
+        "country": "Philippines",
+        "geometry_quality": "simplified_preview"
+      }
+    }
+  ]
+}
