@@ -2,7 +2,7 @@
 
 PHP 8.3 + PostgreSQL API, Maasin City municipal/barangay boundaries (71 features), and 9 QGIS-exported GeoJSON layers for Maasin City, Southern Leyte.
 
-## Endpoints
+## Endpoints.
 - `GET /` — Health check (`?db=check` for safe database diagnostics)
 - `POST /api/incidents/create.php` — Submit incident with optional GPS & photo (`BYTEA` storage in `public.incident_photos`)
 - `GET /api/incidents/list.php` — List recent incidents with `has_photo` & `photo_url`
